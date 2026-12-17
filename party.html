@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plan a party | Marta’s Pizzeria · Boston</title>
+    <link rel="icon" href="images/tomato.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- Shared navigation. The tomato and wordmark link home. -->
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Marta’s Pizzeria home"
+          ><img
+            src="images/tomato.svg"
+            alt=""
+            width="54"
+            height="54"
+         >Marta’s</a
+        >
+        <nav aria-label="Main">
+          <a href="index.html">Home</a><a href="menu.html">Menu</a
+          ><a href="story.html">Our story</a><a href="visit.html">Visit us</a
+          ><a href="party.html" aria-current="page" class="button"
+            >Plan a party</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap inside">
+        <p class="label">Family-style dining</p>
+        <h1>Plan a party</h1>
+        <p class="lead">
+          Get a dinner estimate for 6–30 guests. Choose a date 2–90 days ahead,
+          Tuesday through Sunday. All fields except dessert are required.
+        </p>
+        <div class="pair">
+          <form id="estimate">
+            <!-- JavaScript checks the date, party size and dinner service hours. -->
+            <div>
+              <label for="day">Dinner date</label
+              ><input
+                id="day"
+                name="day"
+                aria-describedby="day-error"
+                type="date"
+                required
+             ><small class="error" id="day-error"></small>
+            </div>
+            <div>
+              <label for="time">Arrival time (Boston time)</label
+              ><select
+                id="time"
+                name="time"
+                aria-describedby="time-error"
+                required
+              >
+                <option value="">Choose a time</option>
+                <option value="17">5 pm</option>
+                <option value="18">6 pm</option>
+                <option value="19">7 pm</option>
+                <option value="20">8 pm (Friday and Saturday)</option></select
+              ><small class="error" id="time-error"></small>
+            </div>
+            <div>
+              <label for="guests">Number of guests</label
+              ><input
+                id="guests"
+                name="guests"
+                aria-describedby="guests-error"
+                type="number"
+                min="6"
+                max="30"
+                required
+             ><small class="error" id="guests-error"></small>
+            </div>
+            <div>
+              <label for="package">Dinner package</label
+              ><select
+                id="package"
+                name="package"
+                aria-describedby="package-error"
+                required
+              >
+                <option value="">Choose a package</option>
+                <option value="18">Classic · $18 per guest</option>
+                <option value="24">Feast · $24 per guest</option></select
+              ><small class="error" id="package-error"></small>
+            </div>
+            <label
+              ><input type="checkbox" id="sweet"> Add cannoli ($6 per
+              guest)</label
+            >
+            <div class="actions">
+              <button class="button" type="submit">Calculate estimate</button
+              ><button type="reset">Reset</button>
+            </div>
+            <noscript
+              >Please enable JavaScript to calculate your estimate.</noscript
+            >
+          </form>
+          <section>
+            <h2>Your estimate</h2>
+            <div id="result" role="status"></div>
+            <p>
+              <b>Classic</b> includes one Margherita or Bianca per two guests,
+              rounded up, plus house salad.
+            </p>
+            <p>
+              <b>Feast</b> includes the same number of pizzas with all four
+              varieties available, house salad and garlic knots.
+            </p>
+            <p>
+              Friday and Saturday dinners include a $40 room fee. Estimates
+              exclude tax and tip. This calculator does not book a table or send
+              your details.
+            </p>
+            <a href="menu.html">Check the menu →</a>
+          </section>
+        </div>
+      </div>
+    </main>
+    <!-- Restaurant details and class project disclosure -->
+    <footer>
+      <div class="wrap">
+        <div class="bar">
+          <strong>Marta’s Pizzeria</strong
+          ><a href="visit.html">North End, Boston</a
+          ><a href="mailto:hello@martas.example">hello@martas.example</a>
+        </div>
+        <small
+          >Nurlan Agayev · ITC 2400 · Fictional restaurant for a class project. Contact details
+          are for demonstration only.</small
+        >
+      </div>
+    </footer>
+  </body>
+</html>

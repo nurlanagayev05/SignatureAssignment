@@ -1,0 +1,9 @@
+W3C Nu HTML Checker
+https://validator.w3.org/nu/?out=json
+File: story.html
+Date: Thu, 17 Dec 2026 20:05:36 GMT
+SHA-256: 9a5e3285572358bb89d047ca195f248f719cdbe3b0e2e6e2eef11d94d4d462c8
+Messages: 0
+
+Original response
+{"version":"26.12.17","messages":[]}

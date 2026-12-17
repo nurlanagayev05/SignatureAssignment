@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu | Marta’s Pizzeria · Boston</title>
+    <link rel="icon" href="images/tomato.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- Shared navigation. The tomato and wordmark link home. -->
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Marta’s Pizzeria home"
+          ><img
+            src="images/tomato.svg"
+            alt=""
+            width="54"
+            height="54"
+         >Marta’s</a
+        >
+        <nav aria-label="Main">
+          <a href="index.html">Home</a
+          ><a href="menu.html" aria-current="page">Menu</a
+          ><a href="story.html">Our story</a><a href="visit.html">Visit us</a
+          ><a href="party.html" class="button">Plan a party</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap inside">
+        <p class="label">Made to order</p>
+        <h1>Our menu</h1>
+        <p class="lead">
+          Our 12-inch pizzas come sliced into six pieces. Prices are in US
+          dollars before tax.
+        </p>
+        <!-- Filter buttons appear only when JavaScript is available. -->
+        <div class="actions filters" hidden>
+          <button type="button" aria-pressed="true">All</button
+          ><button type="button" aria-pressed="false">Pizza</button
+          ><button type="button" aria-pressed="false">Sides</button
+          ><button type="button" aria-pressed="false">Dessert</button>
+        </div>
+        <div class="dishes">
+          <article data-kind="Pizza">
+            <h2>Margherita <span>$17</span></h2>
+            <p>Tomato, fresh mozzarella, basil and olive oil.</p>
+          </article>
+          <article data-kind="Pizza">
+            <h2>Diavola <span>$21</span></h2>
+            <p>Hot soppressata, tomato, mozzarella and chili honey.</p>
+          </article>
+          <article data-kind="Pizza">
+            <h2>Funghi <span>$20</span></h2>
+            <p>Roasted mushrooms, fontina, garlic and thyme.</p>
+          </article>
+          <article data-kind="Pizza">
+            <h2>Bianca <span>$19</span></h2>
+            <p>Whipped ricotta, rosemary, lemon zest and mozzarella.</p>
+          </article>
+          <article data-kind="Sides">
+            <h2>House salad <span>$9</span></h2>
+            <p>Little gem lettuce, fennel and lemon vinaigrette.</p>
+          </article>
+          <article data-kind="Sides">
+            <h2>Garlic knots <span>$8</span></h2>
+            <p>Six knots tossed in parsley butter and pecorino.</p>
+          </article>
+          <article data-kind="Dessert">
+            <h2>Cannoli <span>$6</span></h2>
+            <p>
+              One crisp shell filled with orange ricotta and chocolate chips.
+            </p>
+          </article>
+          <article data-kind="Dessert">
+            <h2>Tiramisu <span>$9</span></h2>
+            <p>Espresso-soaked ladyfingers, mascarpone and cocoa.</p>
+          </article>
+        </div>
+        <p>
+          Our kitchen handles wheat, milk, eggs and nuts. Please tell your
+          server about allergies before ordering.
+        </p>
+        <a href="party.html">See family-style packages →</a>
+      </div>
+    </main>
+    <!-- Restaurant details and class project disclosure -->
+    <footer>
+      <div class="wrap">
+        <div class="bar">
+          <strong>Marta’s Pizzeria</strong
+          ><a href="visit.html">North End, Boston</a
+          ><a href="mailto:hello@martas.example">hello@martas.example</a>
+        </div>
+        <small
+          >Nurlan Agayev · ITC 2400 · Fictional restaurant for a class project. Contact details
+          are for demonstration only.</small
+        >
+      </div>
+    </footer>
+  </body>
+</html>

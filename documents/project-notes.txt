@@ -1,0 +1,47 @@
+Nurlan Agayev
+ITC 2400 Signature Assignment
+Marta’s Pizzeria | Family-owned restaurant
+
+Extract the entire ZIP and open index.html. The five pages share one stylesheet
+and one script. Images, video and audio are local. The Google Maps link requires
+internet access. Email and phone links open the user's configured apps. The
+business, family, address and contact details are fictional. No data is sent.
+
+AI use and prompts
+The user supplied the assignment document and asked ChatGPT to “do this
+assignment”. ChatGPT generated the website content, code, visuals and media,
+then ran browser tests and W3C checks. The following are summaries of the design
+instructions used to implement the rubric, not additional verbatim user prompts.
+
+HTML and navigation
+Build five semantic pages for a family pizzeria with a shared navigation bar,
+a linked logo, a linked pizza image, hours, contact links and a neighborhood map.
+
+CSS
+Use an external stylesheet, Flexbox, Grid, clear hover and keyboard focus
+states, and one media query at each of 1100, 850 and 590 pixels.
+
+JavaScript and form
+Filter the menu by category. Build a dinner estimate for 6–30 people. Check
+the Boston date, arrival time, guest count and package. Explain errors next to
+the fields. Calculate pizzas, food, dessert, room fee, total and per-person cost.
+Provide a reset button. Keep all calculations in the browser.
+
+Image and media sources
+images/margherita.png was generated for this site with OpenAI image generation.
+The prompt requested an overhead Neapolitan Margherita with blistered crust,
+tomato, fresh mozzarella and basil on a white plate on a dark walnut table.
+images/tomato.svg is an original vector drawing coded for the site.
+images/guide.png is a frame from the original pizza-making animation.
+media/pizza.mp4 and media/pizza.webm are two encodings of the same original
+20-second silent animation, drawn programmatically and encoded with FFmpeg.
+media/sunday.mp3 is an original synthesized instrumental written for the site.
+No images, recordings or stock footage were downloaded from third-party sites.
+
+Verification
+The six .txt files named for the HTML pages and CSS contain W3C Nu Checker
+responses. An empty messages array means the checker reported no issues.
+Browser tests covered 320, 390, 768, 851, 1024 and 1440 pixel widths, playback,
+category filters, empty fields, Monday closure, late arrivals and reset.
+For nine guests on Friday at 8 pm, Feast plus cannoli gives five pizzas and
+a total of $216 + $54 + $40 = $310 before tax and tip.

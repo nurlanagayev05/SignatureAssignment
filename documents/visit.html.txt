@@ -1,0 +1,9 @@
+W3C Nu HTML Checker
+https://validator.w3.org/nu/?out=json
+File: visit.html
+Date: Thu, 17 Dec 2026 20:05:36 GMT
+SHA-256: 0ccdfad98b329133722468cf63aed7f127dec8e8e68cfcc00bfa3a60f1e51277
+Messages: 0
+
+Original response
+{"version":"26.12.17","messages":[]}
